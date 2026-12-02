@@ -1,5 +1,5 @@
 ---
-uv_version: 0.13.8
+uv_version: 0.13.12
 
 tool_deploy_default_config_uv:
   uv:
