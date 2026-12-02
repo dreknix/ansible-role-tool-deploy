@@ -1,12 +1,14 @@
 ---
-bat_version: 0.26.1
+bat_version: 0.27.0
 
 tool_deploy_default_config_bat:
   bat:
     action: download_archive
     github:
       repo: sharkdp/bat
-      file: "v{{ bat_version | mandatory }}/bat-v{{ bat_version | mandatory }}-{{ ansible_facts['architecture'] }}-unknown-linux-gnu.tar.gz"
+      file: >-
+        v{{ bat_version | mandatory }}/bat-v{{ bat_version | mandatory }}-{{
+        ansible_facts['architecture'] }}-unknown-linux-gnu.tar.gz
     version:
       args: --version
       match: "bat {{ bat_version | mandatory }}"

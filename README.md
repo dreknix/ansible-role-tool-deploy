@@ -190,14 +190,16 @@ tool_deploy_list:
 [sharkdp / bat](https://github.com/sharkdp/bat)
 
 ``` yaml
-bat_version: 0.26.1
+bat_version: 0.27.0
 
 tool_deploy_list:
   bat:
     action: download_archive
     github:
       repo: sharkdp/bat
-      file: "v{{ bat_version }}/bat-v{{ bat_version }}-x86_64-unknown-linux-gnu.tar.gz"
+      file: >-
+        v{{ bat_version | mandatory }}/bat-v{{ bat_version | mandatory }}-{{
+        ansible_facts['architecture'] }}-unknown-linux-gnu.tar.gz
     version:
       args: --version
       match: "bat {{ bat_version }}"
