@@ -166,7 +166,7 @@ in playbooks.
 [atuinsh / atuin](https://github.com/atuinsh/atuin)
 
 ``` yaml
-atuin_version: 18.24.8
+atuin_version: 18.25.1
 
 tool_deploy_list:
   atuin:
