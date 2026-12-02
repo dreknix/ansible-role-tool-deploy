@@ -1064,7 +1064,7 @@ tool_deploy_list:
 [restic / restic](https://github.com/restic/restic)
 
 ``` yaml
-restic_version: 0.19.1
+restic_version: 0.20.0
 
 tool_deploy_list:
   restic:
