@@ -511,7 +511,7 @@ tool_deploy_list:
 [charmbracelet / glow](https://github.com/charmbracelet/glow)
 
 ``` yaml
-glow_version: 3.0.0
+glow_version: 3.1.0
 
 tool_deploy_list:
   glow:

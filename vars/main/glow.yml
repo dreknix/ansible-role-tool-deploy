@@ -1,5 +1,5 @@
 ---
-glow_version: 3.0.0
+glow_version: 3.1.0
 
 tool_deploy_default_config_glow:
   glow:
