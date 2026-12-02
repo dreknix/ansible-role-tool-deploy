@@ -1148,7 +1148,7 @@ tool_deploy_list:
 [BurntSushi / ripgrep](https://github.com/BurntSushi/ripgrep)
 
 ``` yaml
-rg_version: 15.2.0
+rg_version: 16.0.0
 
 tool_deploy_list:
   rg:
