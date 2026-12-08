@@ -1394,7 +1394,7 @@ tool_deploy_list:
 [astral-sh / uv](https://github.com/astral-sh/uv)
 
 ``` yaml
-uv_version: 0.13.12
+uv_version: 0.13.13
 
 tool_deploy_list:
   uv:
