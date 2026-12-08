@@ -1,5 +1,5 @@
 ---
-prek_version: 0.6.0
+prek_version: 0.6.1
 
 tool_deploy_default_config_prek:
   prek:
