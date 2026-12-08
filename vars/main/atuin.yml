@@ -1,5 +1,5 @@
 ---
-atuin_version: 18.25.1
+atuin_version: 18.26.0
 
 tool_deploy_default_config_atuin:
   atuin:
@@ -8,7 +8,7 @@ tool_deploy_default_config_atuin:
       repo: atuinsh/atuin
       file: >-
         v{{ atuin_version | mandatory }}/atuin-{{
-          ansible_facts['architecture'] }}-unknown-linux-gnu.tar.gz
+          ansible_facts['architecture'] }}-unknown-linux-musl.tar.gz
     version:
       args: --version
       match: "atuin {{ atuin_version | mandatory }}"

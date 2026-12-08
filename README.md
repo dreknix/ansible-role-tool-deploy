@@ -166,7 +166,7 @@ in playbooks.
 [atuinsh / atuin](https://github.com/atuinsh/atuin)
 
 ``` yaml
-atuin_version: 18.25.1
+atuin_version: 18.26.0
 
 tool_deploy_list:
   atuin:
@@ -175,7 +175,7 @@ tool_deploy_list:
       repo: atuinsh/atuin
       file: >-
         v{{ atuin_version | mandatory }}/atuin-{{
-          ansible_facts['architecture'] }}-unknown-linux-gnu.tar.gz
+          ansible_facts['architecture'] }}-unknown-linux-musl.tar.gz
     version:
       args: --version
       match: "atuin {{ atuin_version | mandatory }}"
