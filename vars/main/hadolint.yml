@@ -1,5 +1,5 @@
 ---
-hadolint_version: 2.15.1
+hadolint_version: 2.16.1
 
 tool_deploy_default_config_hadolint:
   hadolint:
