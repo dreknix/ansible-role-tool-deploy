@@ -960,7 +960,7 @@ tool_deploy_list:
 [neovim / neovim](https://github.com/neovim/neovim)
 
 ``` yaml
-nvim_version: 0.12.7
+nvim_version: 0.13.0
 
 tool_deploy_list:
   nvim:

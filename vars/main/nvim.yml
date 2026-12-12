@@ -1,5 +1,5 @@
 ---
-nvim_version: 0.12.7
+nvim_version: 0.13.0
 
 tool_deploy_default_config_nvim:
   nvim:
@@ -14,7 +14,7 @@ tool_deploy_default_config_nvim:
       args: --version
       match: "NVIM v{{ nvim_version | mandatory }}"
     xdg_desktop:
-      src: squashfs-root/nvim.desktop
+      src: squashfs-root/org.neovim.nvim.desktop
       icon: squashfs-root/nvim.png
     man_pages:
       src: squashfs-root/usr/share/man/man1/nvim.1
