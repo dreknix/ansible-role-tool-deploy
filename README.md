@@ -781,7 +781,7 @@ tool_deploy_list:
 [jesseduffield / lazygit](https://github.com/jesseduffield/lazygit)
 
 ``` yaml
-lazygit_version: 0.67.0
+lazygit_version: 0.68.0
 
 tool_deploy_list:
   lazygit:
