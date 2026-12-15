@@ -782,7 +782,7 @@ tool_deploy_list:
 [kubectl](https://kubernetes.io/docs/reference/kubectl/)
 
 ``` yaml
-kubectl_version: 1.34.2
+kubectl_version: 1.37.4
 
 tool_deploy_list:
   kubectl:
