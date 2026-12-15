@@ -523,7 +523,7 @@ tool_deploy_list:
       generate_cmd: gitleaks completion zsh
 ```
 
-### gab
+### glab
 
 [gitlab-org / cli](https://gitlab.com/gitlab-org/cli)
 
