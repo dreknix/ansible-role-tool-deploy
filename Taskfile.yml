@@ -29,6 +29,11 @@ tasks:
     cmds:
       - ansible-playbook --tag readme example/playbook.yml
 
+  test:age:
+    desc: Test deployment of tool age
+    cmds:
+      - ansible-playbook --tag age example/playbook.yml
+
   test:atuin:
     desc: Test deployment of tool atuin
     cmds:

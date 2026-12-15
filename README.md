@@ -161,6 +161,45 @@ ansible-galaxy role install --force --keep-scm-meta -r roles/requirements.yml
 All this configuration examples are also defined in `vars/main/` for referencing
 in playbooks.
 
+### age
+
+[FiloSottile / age](https://github.com/FiloSottile/age)
+
+``` yaml
+age_version: 1.4.0
+
+tool_deploy_default_config_age:
+  age:
+    action: download_archive
+    github:
+      repo: FiloSottile/age
+      file: >-
+        v{{ age_version | mandatory }}/age-v{{ age_version }}-linux-{{
+        "arm64" if ansible_facts['architecture'] == "aarch64" else "amd64" }}.tar.gz
+    version:
+      args: --version
+      match: "v{{ age_version | mandatory }}"
+    copy_files:
+      - src: age-inspect
+        mode: u=rwx,go=rx
+      - src: age-keygen
+        mode: u=rwx,go=rx
+      - src: age-plugin-batchpass
+        mode: u=rwx,go=rx
+      - src: age-plugin-pq
+        mode: u=rwx,go=rx
+      - src: age-plugin-tag
+        mode: u=rwx,go=rx
+      - src: age-plugin-tagpq
+        mode: u=rwx,go=rx
+    man_pages:
+      url:
+        - https://raw.githubusercontent.com/FiloSottile/age/refs/heads/main/doc/age.1
+        - https://raw.githubusercontent.com/FiloSottile/age/refs/heads/main/doc/age-inspect.1
+        - https://raw.githubusercontent.com/FiloSottile/age/refs/heads/main/doc/age-keygen.1
+        - https://raw.githubusercontent.com/FiloSottile/age/refs/heads/main/doc/age-plugin-batchpass.1
+```
+
 ### atuin
 
 [atuinsh / atuin](https://github.com/atuinsh/atuin)

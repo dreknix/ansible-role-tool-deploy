@@ -12,6 +12,16 @@
     - tools
     - readme
 
+- name: Test role with age
+  hosts: '{{ target | default("all") }}'
+  vars:
+    tool_deploy_list: "{{ tool_deploy_default_config_age }}"
+  roles:
+    - role: tool_deploy
+  tags:
+    - age
+    - atuin
+
 - name: Test role with atuin
   hosts: '{{ target | default("all") }}'
   vars:
