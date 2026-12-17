@@ -1222,8 +1222,8 @@ tool_deploy_list:
     github:
       repo: joshmedeski/sesh
       file: >-
-        v{{ sesh_version | mandatory }}/sesh_Linux_{{
-          ansible_facts['architecture'] }}.tar.gz
+        v{{ sesh_version | mandatory }}/sesh_linux_{{ "arm64"
+        if ansible_facts["architecture"] == "aarch64" else "amd64"}}.tar.gz
     version:
       args: --version
       match: "sesh version {{ sesh_version | mandatory }}"
