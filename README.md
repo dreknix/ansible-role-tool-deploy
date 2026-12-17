@@ -265,7 +265,7 @@ tool_deploy_list:
       file: >-
         v{{ betterleaks_version | mandatory }}/betterleaks_{{
           betterleaks_version }}_linux_{{ 'arm64' if
-          ansible_facts['architecture'] == 'arm64' else 'x64' }}.tar.gz
+          ansible_facts['architecture'] == 'aarch64' else 'x64' }}.tar.gz
     version:
       args: --version
       match: "betterleaks version {{ betterleaks_version | mandatory }}"
