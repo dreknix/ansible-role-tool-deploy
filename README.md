@@ -1402,7 +1402,7 @@ tool_deploy_list:
 [astral-sh / ty](https://github.com/astral-sh/ty)
 
 ``` yaml
-ty_version: 1.4.0
+ty_version: 1.5.0
 
 tool_deploy_list:
   ty:
