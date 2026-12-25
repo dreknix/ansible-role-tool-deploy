@@ -706,7 +706,7 @@ tool_deploy_list:
 [kellyjonbrazil / jc](https://github.com/kellyjonbrazil/jc)
 
 ``` yaml
-jc_version: 1.26.3
+jc_version: 1.27.0
 
 tool_deploy_list:
   jc:
