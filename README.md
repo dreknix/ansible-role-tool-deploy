@@ -1203,7 +1203,7 @@ tool_deploy_list:
 [joshmedeski / sesh](https://github.com/joshmedeski/sesh)
 
 ``` yaml
-sesh_version: 2.34.0
+sesh_version: 2.39.0
 
 tool_deploy_list:
   sesh:
@@ -1211,8 +1211,8 @@ tool_deploy_list:
     github:
       repo: joshmedeski/sesh
       file: >-
-        v{{ sesh_version | mandatory }}/sesh_linux_{{ "arm64"
-        if ansible_facts["architecture"] == "aarch64" else "amd64"}}.tar.gz
+        v{{ sesh_version | mandatory }}/sesh_Linux_{{ "arm64"
+        if ansible_facts["architecture"] == "aarch64" else "x86_64"}}.tar.gz
     version:
       args: --version
       match: "sesh version {{ sesh_version | mandatory }}"
