@@ -440,7 +440,7 @@ tool_deploy_list:
 [junegunn / fzf](https://github.com/junegunn/fzf)
 
 ``` yaml
-fzf_version: 0.75.0
+fzf_version: 0.76.0
 
 tool_deploy_list:
   fzf:
