@@ -337,7 +337,7 @@ tool_deploy_list:
 [amir20 / dtop](https://github.com/amir20/dtop)
 
 ``` yaml
-dtop_version: 0.11.4
+dtop_version: 0.11.5
 
 tool_deploy_list:
   dtop:
