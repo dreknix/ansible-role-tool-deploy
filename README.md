@@ -18,7 +18,7 @@ installed. The installation can be forced with the flag `force_install`.
   hosts: '{{ target | default("all") }}'
   vars:
 
-    delta_version: 0.23.0
+    delta_version: 0.25.0
     jq_version: 1.8.2
     task_version: 3.55.0
 
@@ -84,7 +84,7 @@ equivalent to the following playbook definition:
 - name: Deploying tools
   hosts: '{{ target | default("all") }}'
   vars:
-    delta_version: 0.23.0
+    delta_version: 0.25.0
     jq_version: 1.8.2
     task_version: 3.55.0
 
@@ -269,7 +269,7 @@ tool_deploy_list:
 [dandavison / delta](https://github.com/dandavison/delta)
 
 ``` yaml
-delta_version: 0.23.0
+delta_version: 0.25.0
 
 tool_deploy_list:
   delta:
