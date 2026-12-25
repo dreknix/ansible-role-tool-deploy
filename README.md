@@ -569,7 +569,7 @@ tool_deploy_list:
 [gopasspw / gopass](https://github.com/gopasspw/gopass)
 
 ``` yaml
-gopass_version: 1.17.8
+gopass_version: 1.18.3
 
 tool_deploy_list:
   gopass:

@@ -1,5 +1,5 @@
 ---
-gopass_version: 1.17.8
+gopass_version: 1.18.3
 
 tool_deploy_default_config_gopass:
   gopass:
