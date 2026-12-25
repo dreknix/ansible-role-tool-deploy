@@ -1,5 +1,5 @@
 ---
-betterleaks_version: 1.10.1
+betterleaks_version: 2.0.3
 
 tool_deploy_default_config_betterleaks:
   betterleaks:
@@ -12,9 +12,10 @@ tool_deploy_default_config_betterleaks:
           ansible_facts['architecture'] == 'aarch64' else 'x64' }}.tar.gz
     version:
       args: --version
-      match: "betterleaks version {{ betterleaks_version | mandatory }}"
-    bash_completion:
-      generate_args: completion bash
-    zsh_completion:
-      generate_args: completion zsh
+      match: "{{ betterleaks_version | mandatory }}"
+    # broken: https://github.com/betterleaks/betterleaks/issues/677
+    # bash_completion:
+    #   generate_args: completion bash
+    # zsh_completion:
+    #   generate_args: completion zsh
 ...

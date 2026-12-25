@@ -244,7 +244,7 @@ tool_deploy_list:
 [betterleaks / betterleaks](https://github.com/betterleaks/betterleaks)
 
 ``` yaml
-betterleaks_version: 1.10.1
+betterleaks_version: 2.0.3
 
 tool_deploy_list:
   betterleaks:
@@ -257,11 +257,7 @@ tool_deploy_list:
           ansible_facts['architecture'] == 'aarch64' else 'x64' }}.tar.gz
     version:
       args: --version
-      match: "betterleaks version {{ betterleaks_version | mandatory }}"
-    bash_completion:
-      generate_args: completion bash
-    zsh_completion:
-      generate_args: completion zsh
+      match: "{{ betterleaks_version | mandatory }}"
 ```
 
 ### delta
