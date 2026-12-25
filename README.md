@@ -1157,7 +1157,7 @@ tool_deploy_list:
 [astral-sh / ruff](https://github.com/astral-sh/ruff)
 
 ``` yaml
-ruff_version: 0.17.7
+ruff_version: 0.17.8
 
 tool_deploy_list:
   ruff:
