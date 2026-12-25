@@ -940,7 +940,7 @@ tool_deploy_list:
 [walles / moor](https://github.com/walles/moor)
 
 ``` yaml
-moor_version: 2.19.9
+moor_version: 2.20.0
 
 tool_deploy_list:
   moor:
