@@ -642,7 +642,7 @@ tool_deploy_list:
 [hadolint / hadolint](https://github.com/hadolint/hadolint)
 
 ``` yaml
-hadolint_version: 2.16.1
+hadolint_version: 2.17.0
 
 tool_deploy_list:
   hadolint:
