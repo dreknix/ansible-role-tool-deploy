@@ -1513,7 +1513,7 @@ tool_deploy_list:
 [mikefarah / yq](https://github.com/mikefarah/yq)
 
 ``` yaml
-yq_version: 4.54.3
+yq_version: 4.55.1
 
 tool_deploy_list:
   yq:
