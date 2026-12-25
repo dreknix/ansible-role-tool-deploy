@@ -1440,7 +1440,7 @@ tool_deploy_list:
 [charmbracelet / vhs](https://github.com/charmbracelet/vhs)
 
 ``` yaml
-vhs_version: 2.0.0
+vhs_version: 2.0.1
 
 tool_deploy_list:
   vhs:
