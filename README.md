@@ -194,7 +194,7 @@ tool_deploy_default_config_age:
 [atuinsh / atuin](https://github.com/atuinsh/atuin)
 
 ``` yaml
-atuin_version: 18.28.0
+atuin_version: 18.29.0
 
 tool_deploy_list:
   atuin:
